@@ -29,7 +29,3 @@ Voting at Precinct Meetings **North Carolina Democratic Party**, **Plan of Organ
 
 > Each registered Democrat residing in the precinct and in attendance at any precinct meeting, shall be entitled to cast one vote at said meeting.
 
-> 1. There is in attendance a quorum of registered Democrats who reside in the precinct; 
-> 2. The meeting was convened according to notice, access and other requirement of this Plan; 
-> 3. The required order of business for election of officers and delegates and for other business is completed at this meeting. And 
-> 4. The precinct chair certifies to the county chair in writing the names of those in attendance, the names of officers and delegates elected, and the names, address, occupation and employer of the contributors
